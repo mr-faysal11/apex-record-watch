@@ -14,8 +14,9 @@ Tested on APEX 26.2.2 with Oracle Database 23.26:
 
 - two different users: open, editing, saved and deleted messages
 - one user in two tabs, loading the new version, and refreshing the page
+- the saved message stays after the session ends
 
-Tested only with automated script tests, not in APEX: the pause for inactive users, checking again when a tab is shown, and keeping the saved or deleted message after the session ends.
+Tested only with automated script tests, not in APEX: the pause for inactive users, and checking again when a tab is shown.
 
 Not tested yet: APEX 24.1 to 26.1, and modal dialog pages. The import file uses the 24.1 format.
 
