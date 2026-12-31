@@ -1,7 +1,7 @@
 {
   "name": "Record Watch",
   "version": "0.9.0",
-  "description": "Shows who else has the same record open and warns when someone saves or deletes it while you are still working. It warns, it does not lock. Beta release, tested on APEX 26.2.",
+  "description": "Shows who else has the same record open and warns when someone saves or deletes it while you are still working. It warns, it does not lock. Beta release, tested on APEX 26.2 and also run on 24.1.",
   "keywords": [
     "record watch",
     "concurrent editing",
@@ -33,6 +33,7 @@
     ],
     "apex": {
       "versions": [
+        "24.1.0",
         "26.2.0"
       ],
       "plugin": {
