@@ -1,0 +1,46 @@
+{
+  "name": "Record Watch",
+  "version": "0.9.0",
+  "description": "Shows who else has the same record open and warns when someone saves or deletes it while you are still working. It warns, it does not lock. Beta release, tested on APEX 26.2.",
+  "keywords": [
+    "record watch",
+    "concurrent editing",
+    "lost update",
+    "presence",
+    "collaboration",
+    "form",
+    "warning"
+  ],
+  "homepage": "https://github.com/mr-faysal11/apex-record-watch",
+  "bugs": {
+    "url": "https://github.com/mr-faysal11/apex-record-watch/issues",
+    "email": "fm1027111@gmail.com"
+  },
+  "license": "MIT",
+  "commercial": "No",
+  "author": {
+    "name": "Faisal Mehmood",
+    "email": "fm1027111@gmail.com",
+    "url": "https://github.com/mr-faysal11"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mr-faysal11/apex-record-watch.git"
+  },
+  "oracle": {
+    "versions": [
+      "19.0.0"
+    ],
+    "apex": {
+      "versions": [
+        "26.2.0"
+      ],
+      "plugin": {
+        "internalName": "COM.FAISALMEHMOOD.RECORD_WATCH",
+        "type": "dynamic action",
+        "previewImage": "https://raw.githubusercontent.com/mr-faysal11/apex-record-watch/main/preview.png"
+      }
+    }
+  },
+  "demo": "https://oracleapex.com/ords/r/workfortest/record-watch-demo/login"
+}

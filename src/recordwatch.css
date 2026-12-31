@@ -1,0 +1,17 @@
+.recordwatch { display: none; }
+.recordwatch.is-active {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 16px;
+    padding: 12px 16px;
+    border: 1px solid var(--ut-component-border-color, #d0d0d0);
+    border-inline-start: 4px solid var(--ut-palette-info, #0076df);
+    border-radius: var(--ut-component-border-radius, 4px);
+    background: var(--ut-component-background-color, #fff);
+    color: var(--ut-component-text-default-color, #262626);
+}
+.recordwatch.is-editing { border-inline-start-color: var(--ut-palette-warning, #fbce4a); }
+.recordwatch.is-stale { border-inline-start-color: var(--ut-palette-danger, #e95b54); }
+.recordwatch-text { flex: 1 1 280px; display: flex; flex-direction: column; gap: 2px; }
