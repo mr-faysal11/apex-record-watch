@@ -18,7 +18,9 @@ Tested on APEX 26.2.2 with Oracle Database 23.26:
 
 Tested only with automated script tests, not in APEX: the pause for inactive users, and checking again when a tab is shown.
 
-Not tested yet: APEX 24.1 to 26.1, and modal dialog pages. The import file uses the 24.1 format.
+Also run on APEX 24.1.6 by the author. The detailed checks above were recorded on 26.2.2 only.
+
+Not tested yet: APEX 24.2 to 26.1, and modal dialog pages. The import file uses the 24.1 format.
 
 ## Install
 
