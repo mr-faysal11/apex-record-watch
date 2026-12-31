@@ -29,7 +29,7 @@
   },
   "oracle": {
     "versions": [
-      "19.0.0"
+      "23.0.0"
     ],
     "apex": {
       "versions": [
@@ -38,9 +38,9 @@
       "plugin": {
         "internalName": "COM.FAISALMEHMOOD.RECORD_WATCH",
         "type": "dynamic action",
+        "demo": "https://oracleapex.com/ords/r/workfortest/record-watch-demo/login",
         "previewImage": "https://raw.githubusercontent.com/mr-faysal11/apex-record-watch/main/preview.png"
       }
     }
-  },
-  "demo": "https://oracleapex.com/ords/r/workfortest/record-watch-demo/login"
+  }
 }
